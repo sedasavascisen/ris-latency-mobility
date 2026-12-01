@@ -1,0 +1,5 @@
+# Versions used for the reported results
+numpy>=2.0
+torch>=2.0          # results produced with 2.15 on CPU
+matplotlib>=3.6     # paper/make_paper_assets.py
+numba>=0.59         # only thesis_exp/juri/cd_fast.py (compiled coordinate descent)
